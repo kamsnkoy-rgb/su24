@@ -1,0 +1,7 @@
+{
+ "item.su24.kab": "КАБ",
+ "item.su24.trigger": "Кнопка сброса КАБ",
+ "item.su24.plane": "Су-24",
+ "entity.su24.plane": "Су-24",
+ "entity.su24.bomb": "КАБ"
+}
